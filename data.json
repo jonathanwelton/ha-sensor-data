@@ -1,0 +1,71 @@
+{
+  "rooms": {
+    "ava_bedroom": {
+      "friendly_name": "Ava Bedroom Sensor",
+      "humidity": 61.68,
+      "temperature": 18.91
+    },
+    "downstairs_toilet": {
+      "friendly_name": "Downstairs Toilet Sensor",
+      "humidity": 64.72,
+      "temperature": 19.84
+    },
+    "govee": {
+      "friendly_name": "Govee Sensor",
+      "humidity": 71,
+      "temperature": 19.5
+    },
+    "guest_bathroom": {
+      "friendly_name": "Guest Bathroom Sensor",
+      "humidity": 54.31,
+      "temperature": 21.31
+    },
+    "guest_bedroom": {
+      "friendly_name": "Guest Bedroom Sensor",
+      "humidity": 60.24,
+      "temperature": 19.89
+    },
+    "heatmiser_neostat_wifi_current_temperature": {
+      "friendly_name": "Heatmiser neoStat WiFi Current",
+      "temperature": 21.3
+    },
+    "heatmiser_neostat_wifi_current_temperature_2": {
+      "friendly_name": "Heatmiser neoStat WiFi Current",
+      "temperature": 21.6
+    },
+    "heatmiser_neostat_wifi_current_temperature_3": {
+      "friendly_name": "Heatmiser neoStat WiFi Current",
+      "temperature": 21.2
+    },
+    "heatmiser_neostat_wifi_current_temperature_4": {
+      "friendly_name": "Heatmiser neoStat WiFi Current",
+      "temperature": 21
+    },
+    "kitchen": {
+      "friendly_name": "Kitchen Sensor",
+      "humidity": 61.8,
+      "temperature": 19.8
+    },
+    "lounge": {
+      "friendly_name": "Lounge Sensor",
+      "humidity": 59.02,
+      "temperature": 20.05
+    },
+    "main_bathroom": {
+      "friendly_name": "Main Bathroom Sensor",
+      "humidity": 68.53,
+      "temperature": 20.62
+    },
+    "master_bedroom": {
+      "friendly_name": "Master Bedroom Sensor",
+      "humidity": 61.37,
+      "temperature": 18.82
+    },
+    "snug": {
+      "friendly_name": "Snug Sensor",
+      "humidity": 51.57,
+      "temperature": 19.76
+    }
+  },
+  "updated": "2026-12-05T22:41:16.098Z"
+}
