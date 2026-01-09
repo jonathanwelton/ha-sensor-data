@@ -1,0 +1,100 @@
+{
+  "rooms": {
+    "ava_bedroom": {
+      "friendly_name": "Ava Bedroom Sensor",
+      "humidity": 55.77,
+      "temperature": 17.25
+    },
+    "boiler_sensor_device_temperature": {
+      "friendly_name": "Boiler Sensor",
+      "temperature": 25
+    },
+    "dishwasher_sensor_device_temperature": {
+      "friendly_name": "Dishwasher Sensor",
+      "temperature": 20
+    },
+    "downstairs_toilet": {
+      "friendly_name": "Downstairs Toilet Sensor",
+      "humidity": 58.91,
+      "temperature": 18.5
+    },
+    "govee": {
+      "friendly_name": "Kitchen Sensor",
+      "humidity": 52.2,
+      "temperature": 18.2
+    },
+    "guest_bathroom": {
+      "friendly_name": "Guest Bathroom Sensor",
+      "humidity": 60.41,
+      "temperature": 15.87
+    },
+    "guest_bedroom": {
+      "friendly_name": "Guest Bedroom Sensor",
+      "humidity": 57.73,
+      "temperature": 16.08
+    },
+    "heatmiser_neostat_wifi_current_temperature": {
+      "friendly_name": "Heatmiser neoStat WiFi Current",
+      "temperature": 18.8
+    },
+    "heatmiser_neostat_wifi_current_temperature_2": {
+      "friendly_name": "Heatmiser neoStat WiFi Current",
+      "temperature": 20.5
+    },
+    "heatmiser_neostat_wifi_current_temperature_3": {
+      "friendly_name": "Heatmiser neoStat WiFi Current",
+      "temperature": 20.2
+    },
+    "heatmiser_neostat_wifi_current_temperature_4": {
+      "friendly_name": "Heatmiser neoStat WiFi Current",
+      "temperature": 20.3
+    },
+    "landing_first_air_quality_monitor_humidity": {
+      "friendly_name": "First Air Quality Monitor",
+      "humidity": 51
+    },
+    "landing_first_air_quality_monitor_temperature": {
+      "friendly_name": "First Air Quality Monitor",
+      "temperature": 18
+    },
+    "lounge": {
+      "friendly_name": "Lounge Sensor",
+      "humidity": 50.73,
+      "temperature": 19.57
+    },
+    "main_bathroom": {
+      "friendly_name": "Main Bathroom Sensor",
+      "humidity": 61.49,
+      "temperature": 15.82
+    },
+    "master_bedroom": {
+      "friendly_name": "Master Bedroom Sensor",
+      "humidity": 56.99,
+      "temperature": 17.58
+    },
+    "office": {
+      "friendly_name": "Office Sensor",
+      "humidity": 55.04,
+      "temperature": 19.14
+    },
+    "outside": {
+      "friendly_name": "Outside",
+      "humidity": 83,
+      "temperature": 3
+    },
+    "sink_sensor_device_temperature": {
+      "friendly_name": "Sink Sensor",
+      "temperature": 16
+    },
+    "snug": {
+      "friendly_name": "Snug Sensor",
+      "humidity": 50.65,
+      "temperature": 18.44
+    },
+    "washing_machine_sensor_device_temperature": {
+      "friendly_name": "Washing Machine Sensor",
+      "temperature": 21
+    }
+  },
+  "updated": "2027-01-02T16:09:00.481Z"
+}
